@@ -1,0 +1,9 @@
+body{
+    padding: 20px;
+    margin: 20px;
+    border: 0;
+    box-sizing: border-box;
+};
+name{
+    border: 30px;
+}
